@@ -321,7 +321,8 @@ const App = () => {
               <span className="signal-node node-a" />
               <span className="signal-node node-b" />
               <span className="signal-node node-c" />
-              <span className="signal-path path-a" />
+              {/* It's my own project 2500030716 */}
+              <span className="signal-path path-a" />     
               <span className="signal-path path-b" />
             </div>
             <p>Smart slot found: Thursday 10:30, 92% attendance likelihood, zero room conflicts.</p>
